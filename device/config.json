@@ -1,0 +1,8 @@
+{
+    "deviceId": 1,
+    "deviceKey": "[INSERT_YOUR_DEVICE_KEY]",
+    "interval": 5,
+    "reportInterval": 10,
+    "apiUrl": "http://localhost:3000/api/",
+    "audioDeviceId": /* Leave blank to list all devices */ 1
+}

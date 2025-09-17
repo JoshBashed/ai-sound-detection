@@ -1,0 +1,12 @@
+# Ignore database and environment files
+db.sqlite
+.env
+
+# MacOS system files
+.DS_Store
+
+# Node.js dependencies
+node_modules/
+
+# CSS
+public/assets/styles.css
